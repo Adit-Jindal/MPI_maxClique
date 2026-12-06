@@ -89,4 +89,3 @@ The checked-in plots show speedup peaking at approximately **9.2× with 12 proce
 
 ![Speedup versus number of MPI processes](speedup.png)
 
-See [report.pdf](report.pdf) for the project report.
